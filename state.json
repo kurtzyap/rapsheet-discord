@@ -1,7 +1,5 @@
 {
  "seen": [
-  "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3mxkd2e6bmk2f",
-  "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3mxkd33otnk2f",
   "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3mxm7m54evc2k",
   "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3mxm7njvibc2k",
   "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3mxm7ogqhgc2k",
@@ -399,8 +397,10 @@
   "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n43ycwgooc2g",
   "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n44kcaws5c2c",
   "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n44pgtpuo22c",
-  "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n46j4puvn22j"
+  "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n46j4puvn22j",
+  "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n4ateemqsc2r",
+  "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n4bbpbfzfs22"
  ],
  "bootstrapped": true,
- "last_run": "2026-12-09T07:55:18.570523+00:00"
+ "last_run": "2026-12-09T22:56:49.754696+00:00"
 }
