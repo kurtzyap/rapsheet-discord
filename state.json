@@ -1,10 +1,5 @@
 {
  "seen": [
-  "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3my3y5ezmr227",
-  "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3my3ysrh4g227",
-  "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3my3yu5hjqs27",
-  "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3my5rdhawgs2a",
-  "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3my5rerwbts2a",
   "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3my5rmbgzdc2a",
   "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3my5rnayd6k2a",
   "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3my5rohakxk2a",
@@ -399,8 +394,13 @@
   "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n4o62lbyis2r",
   "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n4prkdlqok2a",
   "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n4ps4yx7yk2a",
-  "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n4qpc2y44c2u"
+  "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n4qpc2y44c2u",
+  "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n4v4gxytwc2p",
+  "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n4v4j2crc22p",
+  "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n4vkqtr5c22w",
+  "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n4vksa55ps2w",
+  "at://did:plc:hlvr2omhnmvdmfnvmcuhyevz/app.bsky.feed.post/3n4vogscrw225"
  ],
  "bootstrapped": true,
- "last_run": "2026-12-17T14:06:54.060712+00:00"
+ "last_run": "2026-12-18T07:14:43.448191+00:00"
 }
